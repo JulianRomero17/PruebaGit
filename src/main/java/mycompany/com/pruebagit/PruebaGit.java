@@ -11,6 +11,6 @@ package mycompany.com.pruebagit;
 public class PruebaGit {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Cambie el Hola mundo para probar cambios realizados");
     }
 }
